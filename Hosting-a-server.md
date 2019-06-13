@@ -7,7 +7,7 @@
 1. Download and extract `PhinixServer.zip` to the place you want to host it from
 2. Open the `PhinixServer` directory
 3. (Optional) Open `server.conf` with a text editor and edit it to your liking  
-**NOTE:** The default server config should be fine for most people, but it is recommended you look through them anyway.  
+**NOTE:** The default server config should be fine for most people, but it is recommended you look through it anyway.  
 4. Forward port 16200 through your router and/or firewall
 5. Run `PhinixServer.exe`  
 **MAC/LINUX:** Use Mono to start the server like this: `mono PhinixServer.exe`
