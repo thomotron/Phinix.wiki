@@ -1,4 +1,3 @@
-# Hosting a server
 ## What you'll need
 1. A copy of [PhinixServer.zip](https://github.com/PhinixTeam/Phinix/releases/latest)
 2. Somewhere to host the server
