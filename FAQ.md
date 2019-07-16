@@ -1,0 +1,1 @@
+![Name and body cannot be blank.](https://i.imgur.com/osUYSoB.png)
