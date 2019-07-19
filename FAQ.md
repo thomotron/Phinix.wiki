@@ -1,5 +1,5 @@
 ### Is Phinix compatible with Phi servers?  
-*No*. Phinix uses a completely different backend to Phi, so the two are incompatible with each other.
+*No*. Phinix uses a completely different backend to Phi, so you cannot connect to Phi servers with Phinix and vice-versa.
 
 ### Can I run both Phinix and Phi at the same time?  
 *Yes*, they won't overlap or cause any issues with each other.
