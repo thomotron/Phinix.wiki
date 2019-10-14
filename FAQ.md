@@ -25,4 +25,4 @@ Check out the [troubleshooting wiki page]() and see if your issue is in there. I
 The mod is currently released as an alpha version. Anything and everything is subject to change and new features are actively being worked on.
 
 ### Why are you rewriting Phi instead of updating it?  
-Due to the way the code was laid out, we decided it was easier to start from scratch rather than try to add our own features and fixes in.
+Due to the way the code was laid out, we decided it was easier to start from scratch rather than try to add our own features and fixes in. Specifically it was due to massive security holes with the way it moved data around. It was actively exploited twice in mid-2018; first when a spambot flooded people with chat messages and item trades they couldn't block, and second when the server was wiped and replaced with a picture of a [Sulpur-crested Cockatoo](https://en.wikipedia.org/wiki/Sulphur-crested_cockatoo) through the use of the Phi API.
