@@ -2,7 +2,7 @@
 This is what the majority of people would need to set up their own Phinix server.
 
 ## What you'll need
-1. A copy of [PhinixServer.zip](https://github.com/PhinixTeam/Phinix/releases/latest)
+1. A copy of [PhinixServer.zip](https://github.com/thomotron/Phinix/releases/latest)
 2. Somewhere to host the server
 3. (Mac/Linux users only) an installation of [Mono](https://www.mono-project.com/download/stable/)
 
@@ -25,7 +25,7 @@ If you're the kind of person that likes containers, then we have a Docker image 
 2. An installation of [Docker Engine](https://docs.docker.com/install/)
 
 ## Setting up
-There are automated server builds available through [Docker Hub](https://hub.docker.com/r/phinixteam/phinix) for the `master` and `dev` branches, as well as each release.
+There are automated server builds available through [Docker Hub](https://hub.docker.com/r/thomotron/phinix) for the `master` and `dev` branches, as well as each release.
 1. Forward port 16200/udp through your router/firewall
 2. Create a container with `docker run --tty --interactive --publish 16200:16200/udp thomotron/phinix:latest`  
 **NOTE:** If you want to use a different branch or a specific version, replace `phinix:latest` with `phinix:<branch/release>`  
